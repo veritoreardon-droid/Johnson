@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-[#FFF9F0] text-slate-900 dark:bg-[#141625] dark:text-slate-100 antialiased transition-colors duration-200;
+  }
+}
+
+.font-display {
+  font-family: 'Boogaloo', cursive;
+  letter-spacing: 0.01em;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes mascotBounce {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+@keyframes chickenDance {
+  0% {
+    transform: rotate(-16deg) translateY(0);
+  }
+  50% {
+    transform: rotate(16deg) translateY(-10px);
+  }
+  100% {
+    transform: rotate(-16deg) translateY(0);
+  }
+}
+
+@keyframes flyBanana {
+  0% {
+    transform: translateX(-140px) translateY(12px) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(140px) translateY(-14px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes robotMarch {
+  0%, 100% {
+    transform: translateX(-28px) rotate(-4deg);
+  }
+  50% {
+    transform: translateX(28px) rotate(4deg);
+  }
+}
+
+@keyframes shoutPop {
+  0% {
+    transform: scale(0.65);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.98);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.98);
+    opacity: 0.9;
+  }
+}
+
+.animate-mascot {
+  animation: mascotBounce 2.2s ease-in-out infinite;
+}
+
+.animate-chicken-dance {
+  animation: chickenDance 0.45s steps(2) infinite;
+}
+
+.animate-fly-banana {
+  animation: flyBanana 2.2s linear infinite;
+}
+
+.animate-robot-march {
+  animation: robotMarch 0.8s ease-in-out infinite;
+}
+
+.animate-shout-pop {
+  animation: shoutPop 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 0.9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mascot,
+  .animate-chicken-dance,
+  .animate-fly-banana,
+  .animate-robot-march,
+  .animate-shout-pop,
+  .animate-pulse-ring {
+    animation: none !important;
+  }
+}

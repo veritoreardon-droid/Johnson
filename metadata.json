@@ -1,0 +1,6 @@
+{
+  "name": "Oh Oh! Game",
+  "description": "Fast-reflex voice and tap party game. Hold your nerve through silly distractions and shout Oh Oh! before everyone else.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
